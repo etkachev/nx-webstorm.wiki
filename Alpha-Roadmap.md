@@ -1,7 +1,7 @@
 ## Welcome to the nx-webstorm Alpha Roadmap!
 
 ### Features that we would love to complete
-- [ ] **Settings:** Add settings for the Nx plugin, to allow configuring certain properties for your optimal workflow.
+- [x] **Settings:** Add settings for the Nx plugin, to allow configuring certain properties for your optimal workflow.
   * Be able to configured which `npm packages` 📦  within node_modules to scan for schematics. This is the most **Recommended** configuration to use for optimization and speed purposes, so that on starting Webstorm ⚡, it doesn't have to scan your whole node_modules (which can get quite large 😅).
   * Be able to set `toggle` 🔛 to scan the whole `node_modules` folder for schematics effectively disabling the above feature 🚫. Not recommended for speed purposes as mentioned above, but is easier to maintain since you don't have to manually add any package to the nx plugin settings whenever you add a new `npm package` 📦 that may have schematics.
 - [ ] **Icons:** Add Nrwl icon svg to the Nx tab so that it looks sexy 🔥 and consistent with the rest of the tabs within Webstorm ⚡
